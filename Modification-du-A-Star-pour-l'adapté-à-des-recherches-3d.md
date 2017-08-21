@@ -1,1 +1,1 @@
-Modification du A Star pour l'adapté à des recherches 3d
+Modification du A Star pour l'adapter à des recherches 3d
